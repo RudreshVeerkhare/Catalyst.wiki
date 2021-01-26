@@ -6,7 +6,7 @@
 You can edit/add/remove test cases as you like, and when you are done, it can submit your code and then track the submission in realtime.
 
 ## Feature Guide
-- [Dark Mode]()
+- [Dark Mode](https://github.com/RudreshVeerkhare/Catalyst/wiki/Dark-Mode)
 - [Load Contest]()
 - [Default Template]()
 - [Update Credentials]()
