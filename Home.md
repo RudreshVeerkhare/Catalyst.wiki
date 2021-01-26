@@ -1,4 +1,4 @@
-# Welcome to the Catalyst wiki!
+# Welcome to the Catalyst wiki! (In progress...)
 
 ![quickStartGif](https://raw.githubusercontent.com/RudreshVeerkhare/Catalyst/main/icons/FullLogo_Cropped.svg)
 
